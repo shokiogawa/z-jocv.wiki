@@ -1,6 +1,6 @@
 # Test
 ## スナップショット
-''' mermaid
+'''mermaid
 classDiagram
 Class01 <|-- AveryLongClass : Cool
 Class03 *-- Class04
